@@ -1,0 +1,268 @@
+/* ===============================
+   Global Styles
+=============================== */
+:root {
+  --brand-color: #0a613f;
+  --brand-light: #d5e6da;
+  --text-color: #333;
+  --bg-light: #f4fbf8;
+  --bg-section: #f0f2f1;
+  --transition: all 0.3s ease-in-out;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-color);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ===============================
+   Navbar & Branding
+=============================== */
+.navbar-brand {
+  font-weight: 700;
+  color: var(--brand-color) !important;
+  transition: var(--transition);
+}
+
+.navbar-brand:hover {
+  opacity: 0.8;
+}
+
+/* ===============================
+   Buttons
+=============================== */
+.btn-primary,
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--brand-color) !important;
+  border-color: var(--brand-color) !important;
+  transition: var(--transition);
+}
+
+.btn-outline-secondary {
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.btn-outline-secondary:hover {
+  background-color: var(--brand-color);
+  color: #fff;
+  border-color: var(--brand-color);
+}
+
+/* ===============================
+   Typography & Text
+=============================== */
+.highlighted-text {
+  color: var(--brand-color);
+  font-weight: 700;
+}
+
+.badge-custom {
+  background-color: var(--brand-color);
+  font-weight: 600;
+  font-size: 0.775rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: #fff;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.25rem;
+}
+
+/* ===============================
+   Stats Section
+=============================== */
+.stats-section {
+  background-color: var(--bg-section);
+  padding: 2rem 1rem;
+}
+
+.stat-item {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.stat-icon {
+  font-size: 1.5rem;
+  background-color: var(--brand-light);
+  color: var(--brand-color);
+  width: 42px;
+  height: 42px;
+  line-height: 42px;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  display: inline-block;
+  transition: var(--transition);
+}
+
+.stat-icon:hover {
+  transform: scale(1.1);
+}
+
+/* ===============================
+   Portfolio Filters
+=============================== */
+.portfolio-filter .btn {
+  font-size: 0.85rem;
+  margin: 0 0.3rem 0.5rem 0;
+  padding: 0.35rem 0.75rem;
+  font-weight: 600;
+  border-radius: 0.3rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  transition: var(--transition);
+}
+
+.portfolio-filter .btn.active {
+  background-color: var(--brand-color);
+  color: #fff;
+  border-color: var(--brand-color);
+}
+
+/* ===============================
+   Portfolio Cards
+=============================== */
+.card {
+  border-radius: 0.5rem;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: var(--transition);
+  position: relative;
+  background: #fff;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+  object-fit: cover;
+  height: 160px;
+  width: 100%;
+  transition: var(--transition);
+}
+
+.card:hover img {
+  filter: brightness(0.9);
+}
+
+.duration-badge {
+  position: absolute;
+  bottom: 0.4rem;
+  right: 0.4rem;
+  font-size: 0.75rem;
+  background-color: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.25rem;
+  user-select: none;
+}
+
+.card-title {
+  margin-bottom: 0.3rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.card-subtitle {
+  font-size: 0.8rem;
+  color: #555;
+  background-color: #e9f0ea;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.25rem;
+  display: inline-block;
+  user-select: none;
+}
+
+/* ===============================
+   Why Choose Section
+=============================== */
+.why-choose-section {
+  padding: 3rem 1rem;
+  background-color: var(--bg-section);
+}
+
+.why-list {
+  list-style: none;
+  padding-left: 0;
+  max-width: 600px;
+  margin: auto;
+}
+
+.why-list li {
+  padding-left: 2em;
+  margin-bottom: 1rem;
+  position: relative;
+  font-weight: 500;
+  color: #222;
+}
+
+.why-list li::before {
+  content: "✔";
+  color: var(--brand-color);
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 900;
+  font-size: 1.15rem;
+  line-height: 1;
+  user-select: none;
+}
+
+/* ===============================
+   Footer
+=============================== */
+.footer {
+  font-size: 0.9rem;
+  color: #666;
+  padding: 2rem 1rem;
+  border-top: 1px solid #ddd;
+  text-align: center;
+}
+
+.footer a {
+  color: var(--brand-color);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer a:hover,
+.footer a:focus {
+  text-decoration: underline;
+  opacity: 0.85;
+}
+
+/* ===============================
+   Responsive
+=============================== */
+@media (max-width: 767.98px) {
+  .hero-text {
+    font-size: 1.6rem !important;
+    font-weight: 700 !important;
+  }
+
+  .btn-lg {
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  .card img {
+    height: 120px;
+  }
+
+  .why-list li {
+    font-size: 0.95rem;
+  }
+}
+
+
